@@ -3,7 +3,7 @@
  "package": "mycli",
  "version": "1.0.0",
  "title": "مكتبة mycli للغة APL",
- "description": "مكتبة mycli للغة APL. كلمات عربية للغة APL تلف حزمة mycli.",
+ "description": "عميل MySQL طرفي غني بأسماء عربية: الإعدادات والاستعلامات.",
  "entry": "mycli_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
