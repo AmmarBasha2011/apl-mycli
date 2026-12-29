@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة mycli للغة APL
 
 مكتبة mycli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mycli`.
